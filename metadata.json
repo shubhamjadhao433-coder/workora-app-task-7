@@ -1,0 +1,5 @@
+{
+  "name": "Daily Ticks",
+  "description": "A simple habit tracker to tick off daily habits, track current and best streaks, and view your last 7 days.",
+  "requestFramePermissions": []
+}
